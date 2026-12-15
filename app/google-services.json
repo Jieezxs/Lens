@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "699623971954",
+    "project_id": "lens-51d85",
+    "storage_bucket": "lens-51d85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699623971954:android:af0a4c1b5818b614cc36eb",
+        "android_client_info": {
+          "package_name": "com.example.lens"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7rVpCp-ZWFNo0ARmvCJW9WLL4Pm1amR4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
